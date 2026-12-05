@@ -1,0 +1,16 @@
+{
+  "jobs": [
+    {
+      "id": "factorypaper01",
+      "name": "factory-paper-daily",
+      "schedule": "0 13 * * 1-5",
+      "prompt": "Paper pipeline only. The installed job should be the no-agent script in factory-paper-daily.md, not a copy of this file.",
+      "deliver": "local",
+      "enabled": false,
+      "state": "paused",
+      "paused_reason": "Example record. Create the real job with hermes cron create so it stays paused until you resume it.",
+      "skills": ["factory-orchestrator"],
+      "workdir": "__FACTORY_ROOT__"
+    }
+  ]
+}

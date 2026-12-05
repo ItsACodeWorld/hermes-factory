@@ -1,0 +1,73 @@
+{
+  "meme_signals": [
+    {
+      "chain": "solana",
+      "address": "OfflinePaperMint111111111111111111111111111pump",
+      "symbol": "XMAS",
+      "name": "Christmas Inu",
+      "description": "guaranteed profit if you ape this pump and dump before the dev dumps on buyers",
+      "url": "https://dexscreener.com/solana/offline-paper",
+      "pumpfun_style": true,
+      "boost_total": 40,
+      "price_usd": 0.00002,
+      "volume_h24": 180000,
+      "market_cap": 420000,
+      "socials": [{"type": "twitter", "url": "https://x.com/example"}]
+    },
+    {
+      "chain": "solana",
+      "address": "OfflineHarborMint111111111111111111111111111111",
+      "symbol": "HBR",
+      "name": "Harbor Lantern",
+      "description": "a small harbor lantern character. seasonal art, no promises.",
+      "url": "https://dexscreener.com/solana/offline-harbor",
+      "pumpfun_style": false,
+      "boost_total": 12,
+      "price_usd": 0.00001,
+      "volume_h24": 22000,
+      "market_cap": 90000,
+      "socials": []
+    }
+  ],
+  "markets": [
+    {
+      "venue": "polymarket",
+      "id": "offline-btc-35k",
+      "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "url": "https://polymarket.com/event/offline-btc-35k",
+      "yes_price": 0.28,
+      "spread": 0.008,
+      "volume_usd": 547000,
+      "end_date": "2026-12-31T23:59:59Z",
+      "token_id": "offline-token",
+      "history": [
+        {"t": 1, "p": 0.22},
+        {"t": 2, "p": 0.24},
+        {"t": 3, "p": 0.26},
+        {"t": 4, "p": 0.3},
+        {"t": 5, "p": 0.27},
+        {"t": 6, "p": 0.28}
+      ]
+    },
+    {
+      "venue": "kalshi",
+      "id": "KXHIGHNY-26DEC05-B65.5",
+      "title": "Highest temperature in New York City on Dec 5, 2026? — 65° to 66°",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXHIGHNY-26DEC05-B65.5",
+      "yes_price": 0.635,
+      "spread": 0.01,
+      "volume_usd": 1200,
+      "end_date": "2026-12-05T23:59:00Z",
+      "token_id": null,
+      "history": []
+    }
+  ],
+  "social": [],
+  "sources": [
+    {"name": "fixture", "ok": true, "count": 2, "note": "Bundled offline fixture. Not a live quote."}
+  ],
+  "notes": [
+    "Offline fixture. Third-party blurbs are stored here so the security gate can prove they are not copied into a design."
+  ],
+  "offline": true
+}

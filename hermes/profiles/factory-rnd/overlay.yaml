@@ -1,0 +1,21 @@
+# Merge into ~/.hermes/profiles/factory-rnd/config.yaml
+# Provider keys stay in the profile .env. This file has no secrets.
+
+terminal:
+  backend: local
+  cwd: "__FACTORY_ROOT__"
+  env_passthrough:
+    - FACTORY_ROOT
+    - FACTORY_DB
+
+skills:
+  auto_load:
+    - factory-design
+  external_dirs:
+    - "__FACTORY_ROOT__/.hermes/skills"
+
+delegation:
+  max_spawn_depth: 1
+  max_iterations: 40
+  orchestrator_enabled: false
+  backend: default

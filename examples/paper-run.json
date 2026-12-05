@@ -1,0 +1,327 @@
+{
+  "run_id": "rs-f4adf00d",
+  "offline": false,
+  "themes": [
+    {
+      "theme": "christmas",
+      "count": 5,
+      "example_symbol": "XMAS"
+    },
+    {
+      "theme": "quantum",
+      "count": 5,
+      "example_symbol": "SQ276"
+    },
+    {
+      "theme": "funny",
+      "count": 3,
+      "example_symbol": "FUNNY"
+    },
+    {
+      "theme": "money",
+      "count": 3,
+      "example_symbol": "FUNNY"
+    },
+    {
+      "theme": "super",
+      "count": 3,
+      "example_symbol": "SQ276"
+    }
+  ],
+  "sources": [
+    {
+      "name": "dexscreener",
+      "ok": true,
+      "count": 6,
+      "url": "https://api.dexscreener.com/token-boosts/top/v1"
+    },
+    {
+      "name": "polymarket",
+      "ok": true,
+      "count": 30,
+      "url": "https://gamma-api.polymarket.com/markets?closed=false&limit=30&order=volume24hr&ascending=false"
+    },
+    {
+      "name": "kalshi",
+      "ok": true,
+      "count": 33,
+      "errors": []
+    },
+    {
+      "name": "x",
+      "ok": false,
+      "error": "X_BEARER_TOKEN is not set. Profile links were recorded without engagement counts.",
+      "pointers": [
+        {
+          "token": "XMAS",
+          "url": "https://x.com/xmasinu_"
+        },
+        {
+          "token": "SQ276",
+          "url": "https://x.com/sq276_app"
+        },
+        {
+          "token": "Potatude",
+          "url": "https://x.com/pota_tude"
+        },
+        {
+          "token": "CHRISTMAS",
+          "url": "https://x.com/ChristmasPF"
+        },
+        {
+          "token": "FRTA",
+          "url": "https://x.com/FORTUNAWALLET"
+        },
+        {
+          "token": "FUNNY",
+          "url": "https://x.com/tyler/status/1261382522371551232"
+        }
+      ]
+    }
+  ],
+  "hygiene": [],
+  "designs": [
+    {
+      "id": "mc-895de1a0",
+      "kind": "meme_coin",
+      "title": "Cedar Fable (CEFA)",
+      "status": "approved",
+      "revision": 0,
+      "research_run_id": "rs-f4adf00d",
+      "payload": {
+        "kind": "meme_coin",
+        "title": "Cedar Fable (CEFA)",
+        "theme": "christmas",
+        "name": "Cedar Fable",
+        "ticker": "CEFA",
+        "lore": "Cedar Fable is an original paper-mode character about 'christmas'. It is not affiliated with any listed token, brand, or person. The concept exists so a human can review a launch shape. It is not an invitation to buy.",
+        "tokenomics": {
+          "supply": 1000000000,
+          "decimals": 6,
+          "team_allocation": 0,
+          "premint": 0,
+          "notes": "Fixed supply. No team premine in this paper package."
+        },
+        "token": {
+          "chain": "solana",
+          "standard": "spl",
+          "ticker": "CEFA",
+          "supply": 1000000000,
+          "decimals": 6,
+          "mint_authority": "revoked",
+          "freeze_authority": "revoked",
+          "honeypot_flags": {
+            "sell_tax_bps": 0,
+            "blacklist": false,
+            "hidden_mint": false,
+            "sell_disabled": false,
+            "trading_pause_authority": null,
+            "transfer_hook": null
+          }
+        },
+        "launch": {
+          "venue": "pump.fun-style metadata only",
+          "mode": "paper",
+          "submit": false,
+          "bundle": false,
+          "snipe": false,
+          "initial_buy_sol": 0,
+          "metadata": {
+            "name": "Cedar Fable",
+            "symbol": "CEFA",
+            "description": "Paper concept. Theme: christmas. Not a live token."
+          }
+        },
+        "branding_brief": {
+          "palette": [
+            "#1F3A5F",
+            "#E6D5A8",
+            "#F4F1EA"
+          ],
+          "mascot": "A small drawn fable , no celebrity likeness.",
+          "voice": "Plain and short. No price targets. No urgency.",
+          "do_not": [
+            "Do not use another project's name, ticker, or artwork.",
+            "Do not promise a return.",
+            "Do not tell holders to enter at one time."
+          ]
+        },
+        "observed_signals": [
+          {
+            "symbol": "XMAS",
+            "url": "https://dexscreener.com/solana/4jfrngvvzcce98hwlptizgxmagrcdcvglzdbhgm2pump",
+            "pumpfun_style": true,
+            "volume_h24": 279394.02
+          },
+          {
+            "symbol": "SQ276",
+            "url": "https://dexscreener.com/solana/enlbkxkicxvem5nhnxwayr7akzy8qldhmtdnjkzpump",
+            "pumpfun_style": true,
+            "volume_h24": 36937.89
+          },
+          {
+            "symbol": "Potatude",
+            "url": "https://dexscreener.com/solana/572jdvsax5m14p3y3mpppbtbfmsupfbygv4l3r5ppump",
+            "pumpfun_style": true,
+            "volume_h24": 650071.17
+          },
+          {
+            "symbol": "CHRISTMAS",
+            "url": "https://dexscreener.com/solana/er82mfs7txaqodbwssa43qofnaz7twqw4gmdag2jpump",
+            "pumpfun_style": true,
+            "volume_h24": 15530.73
+          },
+          {
+            "symbol": "FRTA",
+            "url": "https://dexscreener.com/solana/ht25xkdvveah6sxocfexxzypbam81mz15ztxknw7pump",
+            "pumpfun_style": true,
+            "volume_h24": 13268.06
+          }
+        ],
+        "source_hygiene": [],
+        "risk_limits": {
+          "max_position_fraction": 0.02,
+          "max_daily_loss_fraction": 0.03,
+          "paper_bankroll_usd": 1000.0
+        },
+        "execution": {
+          "mode": "paper",
+          "submit": false,
+          "signing": false,
+          "broadcast": false
+        },
+        "disclaimers": [
+          "Entertainment and research only. Not financial advice.",
+          "You can lose money, including the entire paper stake.",
+          "This package does not authorize a live launch or a live order."
+        ],
+        "paper_simulation": {
+          "position_taken": false,
+          "paper_pnl_usd": 0,
+          "scenarios": [
+            {
+              "name": "narrative fades",
+              "paper_pnl_usd": 0,
+              "note": "The paper design buys nothing, so a fade does not create a factory loss."
+            },
+            {
+              "name": "narrative spikes and mean-reverts",
+              "paper_pnl_usd": 0,
+              "note": "No inventory is opened. A spike is not booked as profit."
+            }
+          ],
+          "label": "Scenario sketch only. Not a price forecast and not evidence of profit."
+        }
+      },
+      "security_report": {
+        "gate": "factory-security-v1",
+        "passed": true,
+        "findings": [],
+        "checked_at": "2026-12-05T08:02:48+00:00"
+      },
+      "human_approval": null,
+      "live_handoff": null,
+      "created_at": "2026-12-05T08:02:48+00:00",
+      "updated_at": "2026-12-05T08:02:48+00:00"
+    },
+    {
+      "id": "pm-72fa0a1b",
+      "kind": "prediction_market",
+      "title": "YES Will Bitcoin dip to $35,000 by December 31, 2026?",
+      "status": "approved",
+      "revision": 0,
+      "research_run_id": "rs-f4adf00d",
+      "payload": {
+        "kind": "prediction_market",
+        "title": "YES Will Bitcoin dip to $35,000 by December 31, 2026?",
+        "market": {
+          "venue": "polymarket",
+          "id": "701503",
+          "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+          "url": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+          "end_date": "2027-01-01T05:00:00Z",
+          "yes_price": 0.2875,
+          "spread": 0.0010000000000000009,
+          "volume_usd": 547536.670854
+        },
+        "strategy": {
+          "thesis": "Paper hypothesis only: shrink the polymarket yes price 0.2875 fifteen percent of the way toward one half, which gives 0.3194. Fractional Kelly (0.25) then caps the stake at the risk limits. If that distance is noise, the stake is lost. This is not a forecast.",
+          "model": "shrink_15pct_toward_one_half",
+          "estimated_probability": 0.31937499999999996,
+          "market_probability": 0.2875,
+          "side": "YES",
+          "edge": 0.03187499999999999,
+          "full_kelly": 0.04473684210526314,
+          "kelly_fraction": 0.25,
+          "size_fraction": 0.011184210526315784,
+          "price": 0.2875,
+          "capped_by": [
+            "fractional_kelly"
+          ],
+          "paper_stake_usd": 11.1842,
+          "entry_rule": "Paper fill only, at or better than the recorded yes price, and only for the sized fraction. If the book spread is wider than 0.05, stay flat. Do not place this order on an exchange from this factory.",
+          "exit_rule": "Close the paper position if the modeled side flips, if the daily-loss limit is hit, or 24 hours before the market's end date. Do not add to a losing paper position."
+        },
+        "risk_limits": {
+          "max_position_fraction": 0.02,
+          "max_daily_loss_fraction": 0.03,
+          "paper_bankroll_usd": 1000.0
+        },
+        "execution": {
+          "mode": "paper",
+          "submit": false,
+          "signing": false,
+          "broadcast": false
+        },
+        "disclaimers": [
+          "Entertainment and research only. Not financial advice.",
+          "You can lose money, including the entire paper stake.",
+          "This package does not authorize a live launch or a live order."
+        ],
+        "paper_simulation": {
+          "if_model_is_right": {
+            "trials": 2000,
+            "seed": 649426201,
+            "true_p_yes": 0.31937499999999996,
+            "mean_pnl_usd": 1.4588,
+            "median_pnl_usd": -11.1842,
+            "p05_pnl_usd": -11.1842,
+            "loss_rate": 0.675,
+            "label": "Monte Carlo under an assumed true probability. Not a forecast and not evidence of an edge."
+          },
+          "if_market_is_right": {
+            "trials": 2000,
+            "seed": 649426202,
+            "true_p_yes": 0.2875,
+            "mean_pnl_usd": 0.2918,
+            "median_pnl_usd": -11.1842,
+            "p05_pnl_usd": -11.1842,
+            "loss_rate": 0.705,
+            "label": "Monte Carlo under an assumed true probability. Not a forecast and not evidence of an edge."
+          },
+          "path_illustration": {
+            "available": true,
+            "points": 153,
+            "trades": 1,
+            "ending_side": "YES",
+            "entry_price": 0.0425,
+            "last_price": 0.2875,
+            "ending_equity_usd": 1103.2906,
+            "pnl_usd": 103.2906,
+            "label": "Single public path, one market. Not a held-out backtest and not evidence of an edge."
+          }
+        }
+      },
+      "security_report": {
+        "gate": "factory-security-v1",
+        "passed": true,
+        "findings": [],
+        "checked_at": "2026-12-05T08:02:48+00:00"
+      },
+      "human_approval": null,
+      "live_handoff": null,
+      "created_at": "2026-12-05T08:02:48+00:00",
+      "updated_at": "2026-12-05T08:02:48+00:00"
+    }
+  ]
+}

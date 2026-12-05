@@ -1,0 +1,46 @@
+# Merge into ~/.hermes/profiles/factory-orchestrator/config.yaml
+# after `hermes profile create factory-orchestrator`.
+# Docs:
+#   https://hermes-agent.nousresearch.com/docs/user-guide/configuration
+#   https://hermes-agent.nousresearch.com/docs/user-guide/profiles
+#   https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation
+#   https://hermes-agent.nousresearch.com/docs/user-guide/features/skills
+#   https://hermes-agent.nousresearch.com/docs/user-guide/features/cron
+# Provider keys stay in ~/.hermes/.env. This file has no secrets.
+# `factory hermes sync --apply` replaces __FACTORY_ROOT__.
+
+terminal:
+  backend: local
+  cwd: "__FACTORY_ROOT__"
+  env_passthrough:
+    - FACTORY_ROOT
+    - FACTORY_DB
+
+skills:
+  auto_load:
+    - factory-orchestrator
+  external_dirs:
+    - "__FACTORY_ROOT__/.hermes/skills"
+
+delegation:
+  max_spawn_depth: 2
+  max_iterations: 40
+  max_concurrent_children: 3
+  orchestrator_enabled: true
+  # Needs `hermes -p factory-orchestrator plugins install advanced-delegation`
+  # and Hermes >= 0.22.5. Until that plugin is installed, set backend: default
+  # and run the factory CLI stages yourself.
+  backend: profile_routes
+  backends:
+    profile_routes:
+      default: factory-research
+      profiles:
+        - name: factory-research
+          description: Scouts public meme and prediction-market data through the factory CLI. Does not trade.
+        - name: factory-rnd
+          description: Turns a research brief into a paper design through the factory CLI. Does not deploy tokens.
+        - name: factory-security
+          description: Mandatory gate. Runs factory review. A design is approved only when that command passes.
+
+cron:
+  wrap_response: true
